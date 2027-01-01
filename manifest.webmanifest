@@ -1,0 +1,12 @@
+{
+  "name": "الطارق للصيانة",
+  "short_name": "الطارق",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f9",
+  "theme_color": "#65427d",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
